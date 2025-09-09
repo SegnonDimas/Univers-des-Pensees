@@ -1,0 +1,11 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9C27B0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6A1B9A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad3)"/>
+  <polygon points="0,600 200,400 400,500 600,300 800,400 800,600" fill="rgba(255,255,255,0.1)"/>
+  <polygon points="0,600 100,500 300,600 500,400 700,500 800,600" fill="rgba(255,255,255,0.05)"/>
+</svg>
